@@ -1,0 +1,588 @@
+section{
+    padding: 80px 0px;
+}
+.no-padding{
+    padding: 0px;
+}
+.w100{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0px 20px;
+}
+
+.subtitleGen{
+    text-align: center;
+    color: var(--white);
+    font-weight: 400;
+    font-family: var(--font-BebasNeue);
+    font-size: 40px;
+}
+.color-blue{
+    color: var(--blue);
+}
+.color-white{
+    color: var(--white);
+}
+
+.bg-blue{
+    background-color: var(--blue);
+}
+
+.text-align-start{
+    text-align: start;
+}
+.center-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0px;
+    line-height: 1;
+}
+
+.center-title h3{
+    color: var(--green-ligth);
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.bg-color-blue {
+    background: linear-gradient(to bottom, #0033a0 50%, #ffffff 50%);
+    /* reemplazá #0033a0 por tu azul exacto */
+}
+
+.bg-gris{
+    background-color: var(--color-gris);
+}
+
+/*SWIPPER SLAIDER*/
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+/*
+.swiper .swiper-wrapper .container-img-banner {
+    background-image: url("../img/slaider-img.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 600px;
+    position: relative;
+    z-index: 1;
+}
+*/
+.swiper .swiper-wrapper .container-img-banner {
+    background-image: var(--bg-img-slaider); /* ← Aquí debe decir "slaider" */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 600px;
+    min-height: 600px;
+    position: relative;
+    z-index: 1;
+    
+}
+
+
+.container-info-swipper {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 400px;
+    margin: auto;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    text-align: left;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.6); /* negro con 60% opacidad */
+    border-top: 10px solid var(--blue);
+    padding-left: 30px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.container-info-swipper h2{
+    font-family: var(--font-BebasNeue);
+    color: var(--white);
+    font-size: 40px;
+    font-weight: 400;
+}
+.container-info-swipper .container-texto{
+    margin: 10px 0px;
+    font-family: var(--font-Poppins);
+    line-height: 1.2;
+    font-size: 16px;
+}
+.btn-ver-productos a{
+    margin-top: 10px;
+    background-color: var(--green-ligth);
+    text-decoration: none;
+    padding: 8px 25px;
+    display: inline-block;
+    border-radius: 10px;
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--blue);
+}
+
+
+/**/
+
+.mySwiper .swiper-button-next,
+.mySwiper .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+   /* background-color: var(--ColorWhite);*/
+    border-radius: 10px;
+    color: var(--white);
+    z-index: 10;
+   /* border: 2px solid var(--AzulSwipper);*/
+   transition: all ease .3s;
+   background-color: var(--blue);
+   
+}
+
+
+.mySwiper .swiper-button-next:hover,
+.mySwiper .swiper-button-prev:hover {
+    color: var(--white);
+    background-color: red;
+}
+
+
+
+svg {
+   width: 20% !important; 
+    /* height: 100%;  ← QUITADO */
+    object-fit: contain;
+    transform-origin: center;
+    fill: currentColor;
+   
+    color: var(--white);
+  font-family: 900;
+    pointer-events: none;
+    display: none;
+}
+
+
+
+
+/* Elimina el icono por defecto */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  display: none;
+}
+
+/* Estilo del icono */
+.swiper-button-prev i,
+.swiper-button-next i {
+  font-size: 20px;
+  color: var(--white);
+}
+
+.mySwiper .swiper-button-next {
+    right: 10px !important; /* Ajusta este valor */
+}
+
+/* Mover el botón izquierdo hacia adentro */
+.mySwiper .swiper-button-prev {
+    left: 10px !important; /* Ajusta este valor */
+}
+
+/*fin de flechas*/
+
+
+/**/
+
+/*quienes somos*/
+.container-flex-quienes-somos{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container-img-quienes-somos{
+    width: 45%;
+}
+.container-img-quienes-somos img{
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+}
+.container-info-quienes-somos{
+    width: 45%;
+}
+.container-info-quienes-somos h3{
+    font-family: var(--font-BebasNeue);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--green-ligth);
+}
+.container-info-quienes-somos h2{
+    /*font-size: 45px;
+    font-weight: 400;
+    font-family: var(--font-BebasNeue);*/
+    color: var(--blue);
+}
+.container-flex-quienes-somos .container-texto-quienes-somos{
+    font-size: 14px;
+    font-family: var(--font-Poppins);
+    font-size: 16px;
+    padding: 20px 0px;
+    color: var(--color-texto);
+    line-height: 1.4;
+}
+.container-flex-quienes-somos .container-texto-quienes-somos span{
+    font-weight: 700;
+}
+.btn-ver-mas a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-family: var(--font-BebasNeue);
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+    font-size: 18px;
+    
+}
+.btn-ver-mas a span i{
+    font-weight: 600;
+}
+
+
+
+/*Tipos de productos*/
+/* ===== Tipos de productos ===== */
+/* ===== Tipos de productos ===== */
+.container-tipos-prod {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.flex-tipos-3,
+.flex-tipos2 {
+    display: flex;
+    gap: 20px;
+}
+
+/* Fila de 3 y fila de 2: cada card reparte el ancho por igual dentro de su fila */
+.flex-tipos-3 .tipos-prod,
+.flex-tipos2 .tipos-prod {
+    flex: 1 1 0;
+}
+
+/* Contenedor / enlace de la imagen */
+.tipos-prod .prod {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    height: 100%;
+    display: block;
+    text-decoration: none;
+}
+
+.tipos-prod .prod img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ===== Overlay con texto + flecha ===== */
+.container-btn-texto {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+}
+
+.container-btn-texto span {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(90deg, rgba(0,51,160,0.9), rgba(0,51,160,0.5));
+    color: #ffffff;
+    font-weight: 400;
+    font-family: var(--font-BebasNeue);
+    font-size: 20px;
+    text-transform: uppercase;
+    padding: 14px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.3);
+    backdrop-filter: blur(2px);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.container-btn-texto span i {
+    transition: transform 0.3s ease;
+}
+
+.prod:hover .container-btn-texto span {
+    background: linear-gradient(90deg, rgba(0,51,160,1), rgba(0,51,160,0.8));
+}
+
+.prod:hover .container-btn-texto span i {
+    transform: translateX(4px);
+}
+
+
+/*Nuestro banco banner*/
+.container-banner {
+    background-image: var(--bg-img-banner);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   /* height: 500px;*/
+    min-height: 500px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.container-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.94) 0%,
+        rgba(0, 0, 0, 0.28) 47%,
+        rgba(0, 0, 0, 0.84) 100%
+    );
+    z-index: 1;
+    pointer-events: none; /* para que no bloquee clicks en botones/enlaces del banner */
+}
+
+.container-banner > * {
+    position: relative;
+    z-index: 2; /* el contenido del banner (texto, botones) queda por encima del overlay */
+}
+
+
+.container-title-banner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    line-height: 0.9;
+}
+
+.container-title-banner h2{
+    font-size: 60px;
+    font-weight: 400;
+}
+.container-title-banner h3{
+    font-weight: 400;
+    font-size: 40px;
+}
+
+.flex-container-diagnosticos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0px;
+    flex-wrap: wrap;
+}
+.flex-container-diagnosticos .diagnostico{
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-family: var(--font-BebasNeue);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.flex-container-diagnosticos .diagnostico span{
+    font-weight: 400;
+    font-size: 20px;
+}
+.flex-container-diagnosticos .diagnostico i{
+    color: var(--green-ligth);
+}
+
+.container-solicitud{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.container-solicitud h3{
+    color: var(--white);
+    font-size: 20px;
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+}
+.container-solicitud .btn-solicitud a{
+    padding: 9px 12px;
+    gap: 3px;
+    border-radius: 15px;
+}
+.container-solicitud .btn-solicitud a  i{
+    font-size: 25px;
+    color: var(--green-ligth);
+}
+.container-solicitud .btn-margin-top-cero{
+    margin-top: 0px;
+}
+/*fin nuestro banco*/
+
+
+
+
+
+
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .flex-tipos-3,
+    .flex-tipos2 {
+        flex-wrap: wrap;
+    }
+    .flex-tipos-3 .tipos-prod,
+    .flex-tipos2 .tipos-prod {
+        flex: 1 1 calc(50% - 10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .flex-tipos-3 .tipos-prod,
+    .flex-tipos2 .tipos-prod {
+        flex: 1 1 100%;
+    }
+    .tipos-prod .prod img {
+        height: 220px;
+    }
+    .container-btn-texto span {
+        font-size: 13px;
+        padding: 12px 16px;
+    }
+
+
+
+    /*response contenedor*/
+    .container-info-swipper{
+         left: 50%;
+        transform: translate(-50%, -50%);
+        width: 350px;
+    }
+    .container-info-swipper h2{
+        font-size: 35px;
+    }
+
+
+    @media (max-width: 600px) {
+    .swiper .swiper-wrapper .container-img-banner {
+        background-image: var(--bg-img-slaider-mobile);
+        
+    
+    aspect-ratio: 16 / 9; /* ajusta esto a la proporción real de tu imagen */
+    height: auto;
+    min-height: unset;
+     min-height: 350px;   /* no baja de esto aunque la pantalla sea muy angosta */
+    max-height: 600px;
+}
+    }
+
+    .container-title-banner h2{
+        font-size: 45px;
+    }
+    .container-title-banner h3{
+        font-size: 30px;
+    }
+}
+    
+
+/**/
+
+
+
+
+
+
+
+
+
+@media (max-width:900px ) {
+ .container-flex-quienes-somos .container-texto-quienes-somos{
+    padding: 15px 0px;
+ }
+ .container-img-quienes-somos{
+    width: 50%;
+ }
+}
+
+@media (max-width:800px ) {
+ .container-flex-quienes-somos{
+    flex-direction: column-reverse;
+    gap: 30px;
+ }
+ .container-img-quienes-somos{
+    width: 100%;
+ }
+ .container-info-quienes-somos{
+    width: 100%;
+ }
+}
+/*fin*/
+
+
+@media (max-width: 500px) {
+ .container-info-swipper{
+    width: 300px;
+ }
+
+ .btn-ver-productos a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+ }
+
+ .flex-container-diagnosticos{
+    flex-direction: column;
+
+ }
+ .subtitleGen{
+    font-size: 30px;
+ }
+}
+
+@media (max-width:420px ) {
+ .container-info-swipper{
+    width: 230px;
+ }
+ .container-info-swipper h2{
+    font-size: 25px;
+ }
+ .container-info-swipper .container-texto{
+    font-size: 13px;
+ }
+
+ 
+}

@@ -1,0 +1,125 @@
+/*footer{
+    padding: 30px 0px;
+}
+*/
+.container-flex-footer{
+    display: flex;
+    justify-content: space-around;
+
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px 0px;
+}
+
+/*.container-img-footer{
+    width: 100px;
+}*/
+.container-img-footer img{
+    width: 140px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+.container-flex-footer .footer:nth-child(1){
+    width: 220px;
+}
+
+.container-flex-footer .footer:nth-child(n+2):nth-child(-n+4) {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.container-flex-footer .footer:nth-child(n+2):nth-child(-n+4) a{
+    color: var(--white);
+    text-decoration: none;
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.container-flex-footer .footer:nth-child(n+2):nth-child(-n+5) h3{
+    color: var(--green-ligth);
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.footer .container-footer-text{
+    text-align: start;
+    color: var(--white);
+    line-height: 1.1;
+    font-size: 12px;
+    font-family: var(--font-Poppins);
+    margin-top: 10px;
+}
+
+.flex-redes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.flex-redes .redes{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    background-color: var(--green-ligth);
+    justify-content: center;
+    color: var(--blue);
+    cursor: pointer;
+}
+
+
+
+.container-copia-rigth{
+   background-color: var(--blue-fuerte);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 12px 10px;
+   color: var(--white);
+   font-family: var(--font-Poppins);
+   font-size: 10px;
+   flex-wrap: wrap;
+   text-align: center;
+}
+
+.container-copia-rigth div a{
+    color: white;
+}
+
+.container-copia-rigth div a:hover{
+    color: var(--green-ligth);
+}
+
+
+
+
+
+@media (max-width:940px ) {
+ .container-flex-footer .footer:nth-child(5) h3{
+    text-align: center;
+ }
+}
+
+@media (max-width: 800px) {
+ .container-flex-footer{
+    flex-direction: column;
+    gap: 40px;
+ }
+ .flex-redes{
+    justify-content: start;
+ }
+ .container-flex-footer .footer:nth-child(5) h3{
+    text-align: start;
+ }
+}
