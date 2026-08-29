@@ -196,7 +196,15 @@
             font-family: var(--font-BebasNeue);
             font-weight: 400;
             font-size: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
         }
+        .details-button p{
+            margin-top: -2px;
+        }
+
         
         .details-button:hover {
             background-color: var(--blue);
@@ -241,6 +249,10 @@
             font-size: 25px;
             color: var(--blue);
             transition: all ease .3s;
+        }
+
+        .btn-ver-todo-prod a p{
+            margin-top: -2px;
         }
 
         .btn-ver-todo-prod a:hover{

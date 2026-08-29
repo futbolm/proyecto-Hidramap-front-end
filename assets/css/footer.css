@@ -154,6 +154,12 @@
     flex-direction: column;
     gap: 40px;
  }
+ .container-flex-footer .footer:nth-child(1) {
+    width: 100%;
+}
+ .container-flex-footer .footer:nth-child(n+2):nth-child(-n+4){
+    width: 100%;
+ }
  .flex-redes{
     justify-content: start;
  }

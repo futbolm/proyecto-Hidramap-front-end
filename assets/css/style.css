@@ -155,7 +155,7 @@ section{
 .mySwiper .swiper-button-next:hover,
 .mySwiper .swiper-button-prev:hover {
     color: var(--white);
-    background-color: red;
+    background-color: var(--green-ligth);
 }
 
 
@@ -246,7 +246,7 @@ svg {
     font-weight: 700;
 }
 .btn-ver-mas a{
-    display: inline-block;
+    display: inline-flex;
     text-decoration: none;
     background-color: var(--blue);
     color: var(--white);
@@ -259,6 +259,9 @@ svg {
     font-size: 20px;
     transition: all ease .3s;
 }
+.btn-ver-mas p{
+    margin-top: -3px;
+}
 
 .btn-ver-mas a:hover{
     background-color: var(--green-ligth);
@@ -269,6 +272,28 @@ svg {
 }
 
 
+.nosotros-flex-column{
+    flex-direction: row-reverse;
+}
+.nosotros-flex-column .nosotros-flex-icons{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nosotros-flex-column .nosotros-flex-icons .nosotros-flex-check{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nosotros-flex-column .nosotros-flex-icons .nosotros-flex-check i{
+    color: var(--green-ligth);
+}
+.nosotros-flex-column .nosotros-flex-icons .nosotros-flex-check p{
+    font-family: var(--font-Poppins);
+    font-size: 20px;
+    font-weight: 400;
+}
 
 /*Tipos de productos*/
 /* ===== Tipos de productos ===== */
@@ -338,17 +363,25 @@ svg {
     transition: background 0.3s ease, transform 0.3s ease;
 }
 
-.container-btn-texto span i {
+.container-btn-texto span p {
     transition: transform 0.3s ease;
 }
 
-.prod:hover .container-btn-texto span {
-    background: linear-gradient(90deg, rgba(0,51,160,1), rgba(0,51,160,0.8));
+.container-btn-texto span p{
+    margin-top: -2px;
 }
 
-.prod:hover .container-btn-texto span i {
-    transform: translateX(4px);
+.container-btn-texto span:hover{
+    background-color: var(--blue);
 }
+
+/*.prod:hover .container-btn-texto p {
+    background: linear-gradient(90deg, rgba(0,51,160,1), rgba(0,51,160,0.8));
+}*/
+
+/*.prod:hover .container-btn-texto p  {
+    transform: translateX(4px);
+}*/
 
 
 /*Nuestro banco banner*/

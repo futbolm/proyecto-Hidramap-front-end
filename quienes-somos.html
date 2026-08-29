@@ -262,12 +262,12 @@
 <section>
     <div class="w100">
         
-    <iframe 
-        src="https://www.youtube.com/embed/bOZQb9mWbyY"
-        title="Video de YouTube"
-        frameborder="0"
-        allowfullscreen>
-    </iframe>
+    <div class="container-video">
+                <video controls autoplay muted loop playsinline>
+                    <source src="assets/videos/contruccion.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
 
     </div>
 </section>
@@ -288,6 +288,7 @@
   align-items: center;
   color: #8ce100; /* Verde de la imagen */
   justify-content: center;
+  padding-top: 40px;
 }
 
 .triple-chevron i {
@@ -300,7 +301,7 @@
 
 .flex-contenedor-title-button{
     background: linear-gradient(90deg, #0033A1 0%, #191E76 100%);
-    margin: 30px 0px;
+    /*margin: 30px 0px;*/
     padding: 50px 40px;
     border-radius: 15px;
     display: flex;
@@ -311,8 +312,9 @@
 .flex-contenedor-title-button .container-flex-quienSomos{
     display: flex;
     flex-direction: column;
-    gap: 5px;
-    
+    line-height: 1.2;
+      font-family: var(--font-BebasNeue);
+      
 }
 
 .flex-contenedor-title-button .container-flex-quienSomos div{
@@ -322,31 +324,107 @@
     font-family: var(--font-BebasNeue);
     color: var(--white);
     font-size: 35px;
+  
+}
+.flex-contenedor-title-button .container-flex-quienSomos div i{
+    font-size: 18px;
+}
+
+.flex-contenedor-title-button .container-flex-quienSomos h3{
+    color: var(--green-ligth);
+    font-size: 20px;
     font-weight: 400;
 }
 .flex-contenedor-title-button .flex-buttons{
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 20px;
 }
 .flex-contenedor-title-button .flex-buttons{
     width: 45%;
 }
 .flex-contenedor-title-button .flex-buttons a {
     width: 50%;
+    
 }
 .flex-contenedor-title-button .flex-buttons a button {
     width: 100%;
-    padding: 12px 10px ;
+    
+    padding: 8px 10px ;
     font-family: var(--font-BebasNeue);
     font-weight: 400;
     font-size: 25px;
-    border-radius: 15px;
+    border-radius: 10px;
     border: none;
+    color: var(--blue);
+}
+
+.flex-contenedor-title-button .flex-buttons a .btn-green{
+    background-color: var(--green-ligth);
+}
+
+/*esto viene de productos ojo*/
+  .container-video{
+  width: 100%;
+}
+
+.container-video video{
+  width: 100%;
+  height: auto;      /* mantiene la proporción, evita que se deforme */
+  display: block;     /* quita el espacio fantasma que dejan los inline por defecto */
+  border-radius: 8px; /* opcional, si quieres bordes redondeados */
+}
+/**/
+@media (max-width: 1000px) {
+ .flex-contenedor-title-button .container-flex-quienSomos div{
+    font-size: 30px;
+ }
+ .flex-contenedor-title-button .flex-buttons{
+    width: 50%;
+ }
+}
+
+@media (max-width:900px ) {
+ .flex-contenedor-title-button{
+    flex-direction: column;
+    gap: 30px;
+ }
+ .flex-contenedor-title-button .container-flex-quienSomos{
+    align-items: center;
+ }
+ .flex-contenedor-title-button .flex-buttons{
+    width: 80%
+ }
+}
+@media (max-width:600px ) {
+ .flex-contenedor-title-button .flex-buttons{
+    flex-direction: column;
+    
+ }
+ .flex-contenedor-title-button .flex-buttons a{
+    width: 100%;
+ }
+ .flex-contenedor-title-button{
+    padding: 50px 20px;
+ }
+ 
+ 
+}
+@media (max-width:500px ) {
+ .flex-contenedor-title-button .flex-buttons{
+    width: 100%
+ }
+ .flex-contenedor-title-button .flex-buttons a button{
+    padding: 8px;
+    border-radius: 10px;
+ }
+ .flex-contenedor-title-button .container-flex-quienSomos{
+    width: 100%;
+ }
 }
 </style>
 
-<div>
+<section>
     <div class="w100">
         <div class="flex-contenedor-title-button ">
             <div class="container-flex-quienSomos">
@@ -356,22 +434,59 @@
                 </div>
             </div>
             <div class="flex-buttons">
-                <a href=""><button>Ver Productos</button></a>
+                <a href=""><button class="btn-green">Ver Productos</button></a>
                 <a href=""><button>Ver Servicios</button></a>
             </div>
         </div>
     </div>
-</div>
+</section>
+
+
+
+<section>
+    <div class="w100">
+        <div class="container-flex-quienes-somos nosotros-flex-column">
+            <div class="container-img-quienes-somos">
+                <img src="assets/images/nosotros1.2.png" alt="">
+            </div>
+            <div class="container-info-quienes-somos">
+                <h3>nosotros</h3>
+                <h2 class="subtitleGen text-align-start">CONTAMOS CON:</h2>
+                <div class="container-texto-quienes-somos nosotros-flex-icons">
+                    <div class="nosotros-flex-check">
+                        <i class="fa-solid fa-circle-check fa-xl"></i>
+                        <p>Laboratorio oleohidráulico.</p>
+                    </div>
+                    <div class="nosotros-flex-check">
+                        <i class="fa-solid fa-circle-check fa-xl"></i>
+                        <p>Comercialización de componentes oleohidráulicos.</p>
+                    </div>
+                    <div class="nosotros-flex-check">
+                        <i class="fa-solid fa-circle-check fa-xl"></i>
+                        <p>Capactación y cursos oleohidráulicos.</p>
+                    </div>
+                </div>
+                <a href="#contacto" class="triple-chevron">
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
 
   
-<section class="padding-top-cero">
+<section class="" id="contacto">
    <div class="w100">
-        <div class="container-publicitario-sector ">
+        <div class="container-publicitario-sector " >
             <h2>¿Buscas repuestos garantizados o <br> <span> mantenimiento especializado?</span></h2>
             <p>¡Coméntanos en que sector operas y te contactaremos con un especialista!</p>
 
             <div class="btn-ver-todo-prod ver-mas-white btn-solicitud btn-margin-top-cero btn-sector">
-                    <a href=""> <i class="fa-brands fa-whatsapp"></i> <span>ESCRIBENOS AHORA </span></a>
+                    <a href="#"> <i class="fa-brands fa-whatsapp"></i> <span>ESCRIBENOS AHORA </span></a>
                 </div>
         </div>
    </div>

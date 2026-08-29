@@ -411,7 +411,7 @@
                   <p>parker</p>
                 </div>
                 <div class="ver-producto-detalle">
-                  <button>VER DETALLES →</button>
+                  <button>VER DETALLES <p> →</p></button>
                 </div>
             </a>
               <a href="producto-detalle.html" class="productos">
@@ -423,7 +423,7 @@
                   <p>parker</p>
                 </div>
                 <div class="ver-producto-detalle">
-                  <button>VER DETALLES →</button>
+                  <button>VER DETALLES <p> →</p></button>
                 </div>
             </a>
               <a href="producto-detalle.html" class="productos">
@@ -435,7 +435,7 @@
                   <p>parker</p>
                 </div>
                 <div class="ver-producto-detalle">
-                  <button>VER DETALLES →</button>
+                  <button>VER DETALLES <p> →</p></button>
                 </div>
             </a>
               <a href="producto-detalle.html" class="productos">
@@ -447,7 +447,7 @@
                   <p>parker</p>
                 </div>
                 <div class="ver-producto-detalle">
-                  <button>VER DETALLES →</button>
+                  <button>VER DETALLES <p> →</p></button>
                 </div>
             </a>
 
@@ -460,7 +460,7 @@
                   <p>parker</p>
                 </div>
                 <div class="ver-producto-detalle">
-                  <button>VER DETALLES →</button>
+                  <button>VER DETALLES <p> →</p></button>
                 </div>
             </a>
             </div>
@@ -582,14 +582,18 @@
         display: flex;
         align-items: center;
         gap: 8px;
-        padding: 6px 0;
+        /*padding: 6px 0;*/
+         padding: 6px 20px;      /* antes: padding: 6px 0; */
+        margin: 0 -20px;         /* compensa el padding del contenedor padre */
         font-family: var(--font-BebasNeue);
         font-weight: 400;
         font-size: 18px;
         color: var(--text-secondary);
+        transition: all ease .3s;
+        cursor: pointer;
       }
       .categoria-lista li:hover{
-        background-color: red;
+        background-color: var(--Gris-humo-suave);
       }
 
       .categoria-lista input[type="checkbox"] {
@@ -759,20 +763,34 @@
       }*/
       .container-flex-producto .productos{
         /*width: 300px;*/
-        padding: 15px;
+        /*padding: 15px;*/ /*esto lo quitamos ojo */
         border: 2px solid var(--borde-ligth);
         border-radius: 10px;
+        overflow: hidden;
       }
       .container-flex-producto .container-img-producto{
         width: 100%;
+        overflow: hidden;
       }
       .container-flex-producto .container-img-producto img{
         width: 100%;
+         transition: transform 0.6s ease;
+      }
+
+      .productos:hover .container-img-producto img {
+          transform: scale(1.05);
       }
 
       .container-flex-producto .productos .container-flex-texto{
-        margin: 10px 0px;
+        margin-top: 10px;
         line-height: 1.2;
+        padding: 15px;
+        padding-bottom: 5px;
+      }
+
+      .container-flex-producto .ver-producto-detalle{
+        padding: 10px 15px;
+        padding-bottom: 15px;
       }
       .container-flex-producto .productos .container-flex-texto h2{
         font-family: var(--font-BebasNeue);
@@ -797,6 +815,13 @@
         color: var(--white);
         font-size: 25px;
         border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+      }
+      .ver-producto-detalle button p{
+        margin-top: -3px;
       }
 
       .container-flex-video-productos{
@@ -894,19 +919,15 @@
     });
   });
 
-  // Estado inicial según breakpoint: desktop = todas abiertas, mobile = solo la primera
+  // Estado inicial según breakpoint: desktop = todas abiertas, mobile = todas cerradas
   function setEstadoInicialCategorias(esDesktop) {
     const categorias = document.querySelectorAll(".categoria");
-    categorias.forEach((cat, index) => {
+    categorias.forEach((cat) => {
       if (esDesktop) {
         cat.classList.add("abierta");
       } else {
-        // en mobile: solo la primera se queda abierta, el resto se cierra
-        if (index === 0) {
-          cat.classList.add("abierta");
-        } else {
-          cat.classList.remove("abierta");
-        }
+        // en mobile: todas cerradas de entrada
+        cat.classList.remove("abierta");
       }
     });
   }
@@ -933,7 +954,7 @@
 
   function setEstadoFiltro(e) {
     if (e.matches) {
-      // Entramos a mobile: arranca abierto
+      // Entramos a mobile: arranca abierto (el panel se ve, como en la captura)
       filtro.classList.add("abierto");
     } else {
       // Desktop: no importa, pero lo dejamos limpio
