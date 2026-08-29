@@ -4,7 +4,7 @@
             searchResults.innerHTML = `
                 <div class="search-no-results">
                     <i class="fa-solid fa-search"></i>
-                    No se encontraron resultados para "<strong>${searchInputModal.value}</strong>"
+                    No se encontraron resultados para "${searchInputModal.value}"
                 </div>
             `;
             return;
