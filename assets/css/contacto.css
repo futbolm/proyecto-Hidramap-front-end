@@ -18,7 +18,9 @@
     border-radius: 10px;
     height: 250px;
 }
-
+.container-contacto-title{
+    margin-bottom: 40px;
+}
 .container-inputs-flex{
     display: flex;
     gap: 20px;
@@ -75,6 +77,7 @@
     color: var(--color-carbon);
     font-weight: 400;
     font-size: 14px;
+    line-height:1.1;
 
 }
 
@@ -90,6 +93,7 @@
     font-size: 16px;
     color: var(--color-carbon);
     font-weight: 400;
+    line-height: 1.1;
 }
 
 
@@ -128,7 +132,12 @@
     border: 2px solid var(--blue);
     align-items: center;
     color: var(--blue);
+    transition: all ease .3s;
+}
 
+.btn-google-maps a:hover{
+    background-color: var(--blue);
+    color: var(--white);
 }
 
 .container-datos-contact h3{
@@ -189,6 +198,20 @@
  }
 }
 
+@media (max-width:600px ) {
+ .container-contacto-title h2{
+    font-size: 40px;
+ }
+}
+
+@media (max-width:500px ) {
+ .container-contacto-title p{
+    font-size: 15px;
+ }
+ .container-input label{
+    font-size: 15px;
+ }
+}
 
 @media (max-width:700px ) {
  .container-inputs-flex{

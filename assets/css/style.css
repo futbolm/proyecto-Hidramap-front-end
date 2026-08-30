@@ -21,6 +21,7 @@ section{
     font-weight: 400;
     font-family: var(--font-BebasNeue);
     font-size: 50px;
+    line-height: 1.1;
 }
 .color-blue{
     color: var(--blue);
@@ -59,6 +60,10 @@ section{
 
 .bg-gris{
     background-color: var(--color-gris);
+}
+
+.paddind-40{
+    padding: 40px 0px;
 }
 
 /*SWIPPER SLAIDER*/
@@ -516,8 +521,8 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     min-height: 300px;
     margin: 40px 0px;
     position: relative;
-    margin-bottom: 0px;
-
+    /*margin-bottom: 0px;
+*/
 }
 
 .container-info-sector{
@@ -547,6 +552,7 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     font-family: var(--font-BebasNeue);
     font-size: 50px;
     font-weight: 400;
+    line-height: 1.1;
 }
  .container-banner-sector{
     width: 100%;
@@ -668,6 +674,7 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     font-weight: 400;
     font-size: 18px;
     text-align: center;
+    line-height: 1.1;
 }
 .container-publicitario-sector .btn-sector{
     margin-top: 0px;
@@ -748,12 +755,20 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
 .flex-container-somos .container-contenido-somos{
     background-color: var(--green-ligth);
     border-radius: 15px;
-    padding: 4px 30px;
+    padding: 8px 30px;
     font-family: var(--font-BebasNeue);
     font-size: 35px;
     color: var(--blue);
+    line-height: 1.1;
+    text-align: center;
+}
+.flex-container-somos .with-capacitaciones{
+    width: 700px;
 }
 
+.flex-container-somos .separation-capa{
+    margin: 30px 0px;
+}
 .flex-container-somos p{
     font-family: var(--font-Poppins);
     font-size: 15px;
@@ -761,6 +776,122 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     color: var(--color-texto);
     text-align: center;
 }
+
+/**/
+
+  .triple-chevron {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #8ce100; /* Verde de la imagen */
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.triple-chevron i {
+  font-size: 35px;
+  line-height: 0.5; /* Reduce el espacio vertical entre chevrones */
+  font-weight: 900;
+}
+
+
+
+.flex-contenedor-title-button{
+    background: linear-gradient(90deg, #0033A1 0%, #191E76 100%);
+    /*margin: 30px 0px;*/
+    padding: 50px 40px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+.flex-contenedor-title-button .container-flex-quienSomos{
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+      font-family: var(--font-BebasNeue);
+      
+}
+
+.flex-contenedor-title-button .container-flex-quienSomos div{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-BebasNeue);
+    color: var(--white);
+    font-size: 35px;
+  
+}
+.flex-contenedor-title-button .container-flex-quienSomos div i{
+    font-size: 18px;
+}
+
+.flex-contenedor-title-button .container-flex-quienSomos h3{
+    color: var(--green-ligth);
+    font-size: 20px;
+    font-weight: 400;
+}
+.flex-contenedor-title-button .flex-buttons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.flex-contenedor-title-button .position-left {
+    justify-content: space-around;
+}
+.flex-contenedor-title-button .flex-buttons{
+    width: 45%;
+}
+.flex-contenedor-title-button .flex-buttons a {
+    width: 50%;
+    
+}
+.flex-contenedor-title-button .flex-buttons a button {
+    width: 100%;
+    
+    padding: 8px 10px ;
+    font-family: var(--font-BebasNeue);
+    font-weight: 400;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+    color: var(--blue);
+    cursor: pointer;
+    border: 1px solid transparent;
+
+    transition: all ease .3s;
+}
+.flex-contenedor-title-button .flex-buttons a button:hover{
+    background-color: var(--blue);
+    color: var(--white);
+    border: 1px solid var(--borde-ligth);
+}
+.flex-contenedor-title-button .flex-buttons a .btn-green{
+    background-color: var(--green-ligth);
+    transition: all ease .3s;
+}
+.flex-contenedor-title-button .flex-buttons a .btn-green:hover{
+    background-color: var(--blue);
+    color: var(--white);
+    border: 1px solid var(--green-fuerte);
+}
+
+/*esto viene de productos ojo*/
+  .container-video{
+  width: 100%;
+}
+
+.container-video video{
+  width: 100%;
+  height: auto;      /* mantiene la proporción, evita que se deforme */
+  display: block;     /* quita el espacio fantasma que dejan los inline por defecto */
+  border-radius: 8px; /* opcional, si quieres bordes redondeados */
+}
+/**/
+
+
 
 /*fin*/
 
@@ -799,9 +930,29 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     font-size: 20px;
     font-weight: 400;
     cursor: pointer;
+    transition: all ease .3s;
 }
+
+.container-grid-sector .container-info-servicio .btn-servicios button:hover{
+    background-color: var(--blue);
+}
+
 .container-grid-sector .container-info-servicio .btn-servicios button i{
     font-size: 25px;
+}
+
+.container-grid-sector .container-info-servicio .btn-capacity button{
+    border-radius: 10px;
+    padding: 6px 50px;
+    font-size: 20px;
+    background-color: var(--blue);
+    transition: all ease .3s;
+}
+.container-grid-sector .container-info-servicio .btn-capacity button:hover{
+    background-color: var(--green-ligth);
+}
+.container-grid-sector .container-info-servicio .btn-capacity button p{
+    margin-top: -2px;
 }
 /**/
 
@@ -818,6 +969,7 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
         gap: 10px;
         text-transform: uppercase;
         flex-wrap: wrap;
+        line-height: 1.1;
        
 
     }
@@ -869,6 +1021,19 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
 }
 
 
+
+
+/*mq de la vista quienes somos*/
+@media (max-width: 1000px) {
+ .flex-contenedor-title-button .container-flex-quienSomos div{
+    font-size: 30px;
+ }
+ .flex-contenedor-title-button .flex-buttons{
+    width: 50%;
+ }
+}
+/*fin*/
+
 @media (max-width: 900px) {
     .flex-tipos-3,
     .flex-tipos2 {
@@ -904,7 +1069,7 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
         height: 220px;
     }
     .container-btn-texto span {
-        font-size: 13px;
+        /*font-size: 13px;*/
         padding: 12px 16px;
     }
 
@@ -965,6 +1130,42 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     .container-publicitario-sector p{
         font-size: 16px;
     }
+
+    /*vista quienes somos*/
+        .flex-contenedor-title-button .flex-buttons{
+            flex-direction: column;
+            
+        }
+        .flex-contenedor-title-button .flex-buttons a{
+            width: 100%;
+        }
+        .flex-contenedor-title-button{
+            padding: 50px 20px;
+        }
+    /*fin*/
+
+    .container-info-sector h2{
+        font-size: 40px;
+    }
+    .container-info-sector{
+        width: 70%;
+    }
+
+    .flex-container-somos .container-contenido-somos{
+        font-size: 25px;
+    }
+
+    .nosotros-flex-column .nosotros-flex-icons .nosotros-flex-check p{
+        font-size: 16px;
+    }
+
+    .container-enlaces-navegacion a{
+        font-size: 20px;
+    }
+
+    .container-title-capacitaciones h2{
+        font-size: 30px;
+    }
 }
     
 
@@ -985,12 +1186,24 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
  .container-img-quienes-somos{
     width: 50%;
  }
+
+ /*vista quienes somos*/
+ .flex-contenedor-title-button{
+    flex-direction: column;
+    gap: 30px;
+ }
+ .flex-contenedor-title-button .container-flex-quienSomos{
+    align-items: center;
+ }
+ .flex-contenedor-title-button .flex-buttons{
+    width: 80%
+ }
 }
 
 @media (max-width:800px ) {
  .container-flex-quienes-somos{
     flex-direction: column-reverse;
-    gap: 30px;
+    gap: 60px;
  }
  .container-img-quienes-somos{
     width: 100%;
@@ -998,7 +1211,21 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
  .container-info-quienes-somos{
     width: 100%;
  }
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
 /*fin*/
 
 
@@ -1039,11 +1266,50 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
     }
 
     .container-info-sector{
-        width: 70%;
+       /* width: 70%;*/
+       width: 85%;
         min-width: 200px;
         padding: 50px 20px;
         
     }
+
+
+
+    /*vista quienes somos*/
+    .flex-contenedor-title-button .flex-buttons{
+        width: 100%
+    }
+    .flex-contenedor-title-button .flex-buttons a button{
+        padding: 8px;
+        border-radius: 10px;
+    }
+    .flex-contenedor-title-button .container-flex-quienSomos{
+        width: 100%;
+    }
+    /*fin*/
+    .flex-container-somos .container-contenido-somos{
+        font-size: 20px;
+    }
+
+    .flex-contenedor-title-button .container-flex-quienSomos div{
+        font-size: 24px;
+    }
+
+    .nosotros-flex-column .nosotros-flex-icons .nosotros-flex-check p{
+        font-size: 14px;
+    }
+
+    .container-grid-sector .container-info-servicio h2{
+        font-size: 24px;
+    }
+    .container-grid-sector .container-info-servicio .contenedor-texto-service{
+        font-size: 14px;
+    }
+
+    .container-title-capacitaciones h2{
+        font-size: 25px;
+    }
+    
 }
 
 /* MOVILE CAPACITACIONES */
@@ -1065,10 +1331,10 @@ background-image: var(--bg-img-banner-sector); /* ← Aquí debe decir "slaider"
  }
 
  .container-publicitario-sector h2{
-        font-size: 27px;
+        font-size: 22px;
     }
     .container-publicitario-sector p{
-        font-size: 16px;
+        font-size: 13px;
     }
  
 }

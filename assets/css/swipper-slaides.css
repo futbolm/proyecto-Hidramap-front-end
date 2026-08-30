@@ -77,6 +77,7 @@
             font-family: var(--font-BebasNeue);
             font-size: 28px;
             font-weight: 400;
+            line-height: 1.1;
             /*margin-bottom: 0.5rem;*/
            
             /*text-align: center;*/
@@ -207,7 +208,7 @@
 
         
         .details-button:hover {
-            background-color: var(--blue);
+            background-color: var(--blue-fuerte);
             color: var(--white);
         }
         
@@ -340,7 +341,7 @@
 
          @media (max-width:1060px){
             .details-button{
-                font-size: 15px;
+                font-size: 20px;
             }
         }
 
@@ -404,7 +405,7 @@
 
             .details-button {
                 padding:10px 10px;
-                font-size: 16px;
+                font-size: 20px;
             }
 
 
@@ -428,7 +429,7 @@
             }
 
             .details-button {
-                font-size: 17px;
+                font-size: 19px;
             }
         }
 
@@ -645,6 +646,10 @@
         .logos-container .ver-mas-blue a{
             background-color: var(--blue);
             color: var(--white);
+            transition: all ease .3s;
+        }
+        .logos-container .ver-mas-blue a:hover{
+            background-color: var(--green-ligth);
         }
         
         .logos-swiper {
@@ -746,6 +751,11 @@
             
             .logos-swiper {
                 width: calc(100% - 80px);
+            }
+
+            .logos-swiper-nav{
+                width: 40px;
+                height: 40px;
             }
             
             
