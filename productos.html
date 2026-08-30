@@ -437,25 +437,24 @@
     
 
     <script>
-  // ============================
-  // ACORDEÓN DE CATEGORÍAS
-  // ============================
+  
+  /*acordeon categorias*/
 
-  // Toggle individual al hacer click en cada header (funciona en desktop y mobile)
+  // al hacer click en cada header funciona en destok y movile  
   document.querySelectorAll(".categoria-header").forEach((header) => {
     header.addEventListener("click", () => {
       header.closest(".categoria").classList.toggle("abierta");
     });
   });
 
-  // Estado inicial según breakpoint: desktop = todas abiertas, mobile = todas cerradas
+  // Estado inicial desktop = todas abiertas, mobile = todas cerradas
   function setEstadoInicialCategorias(esDesktop) {
     const categorias = document.querySelectorAll(".categoria");
     categorias.forEach((cat) => {
       if (esDesktop) {
         cat.classList.add("abierta");
       } else {
-        // en mobile: todas cerradas de entrada
+        // en mobile todas cerradas de entrada
         cat.classList.remove("abierta");
       }
     });
@@ -467,9 +466,9 @@
     setEstadoInicialCategorias(e.matches);
   }); // si el usuario resiza la ventana
 
-  // ============================
+  
   // TOGGLE GENERAL DEL FILTRO (mobile)
-  // ============================
+  
 
   const filtro = document.getElementById("filtro");
   const filtroTitulo = document.getElementById("filtroTitulo");
@@ -478,21 +477,21 @@
     filtro.classList.toggle("abierto");
   });
 
-  // Al cargar (y si cambia el tamaño de pantalla), setea el estado según el breakpoint
+  // Al cargar si cambia el tamaño de pantalla, setea el estado según el media query
   const mediaMobile = window.matchMedia("(max-width: 900px)");
 
   function setEstadoFiltro(e) {
     if (e.matches) {
-      // Entramos a mobile: arranca abierto (el panel se ve, como en la captura)
+      // cuando estamos en movile arranca abierto 
       filtro.classList.add("abierto");
     } else {
-      // Desktop: no importa, pero lo dejamos limpio
+      // ddestok lo dejamos limpio
       filtro.classList.remove("abierto");
     }
   }
 
   setEstadoFiltro(mediaMobile); // estado inicial al cargar
-  mediaMobile.addEventListener("change", setEstadoFiltro); // si el usuario resiza la ventana
+  mediaMobile.addEventListener("change", setEstadoFiltro); // si se resiza la ventana
 </script>
 
     <script>
@@ -520,12 +519,11 @@
       // Cierra el dropdown
       selector.classList.remove('abierto');
  
-      // Aquí puedes disparar tu lógica real de ordenamiento:
-      // console.log('Ordenar por:', opcion.dataset.valor);
+      
     });
   });
  
-  // Cerrar el dropdown si se hace click fuera
+  // Cerramos si hacemos click fuera
   document.addEventListener('click', (e) => {
     if (!selector.contains(e.target)) {
       selector.classList.remove('abierto');

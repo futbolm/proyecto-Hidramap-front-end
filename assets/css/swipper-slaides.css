@@ -237,7 +237,7 @@
             margin-top: 50px;
         }
         .btn-ver-todo-prod a{
-            display: inline-flex;
+            /*display: inline-flex;
             align-items: center;
             justify-content: center;
             text-decoration: none;
@@ -249,7 +249,36 @@
             font-weight: 400;
             font-size: 25px;
             color: var(--blue);
+            transition: all ease .3s;*/
+
+            
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            background-color: var(--green-ligth);
+            padding: 10px 40px;
+            border-radius: 20px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+            gap: 5px;
+            font-family: var(--font-BebasNeue);
+            font-weight: 400;
+            font-size: 25px;
+            /**/
+            color: var(--blue);
+           /* color: var(--color-WhatsApp);*/
+            
             transition: all ease .3s;
+        }
+        .btn-ver-todo-prod .sin-sombra{
+            box-shadow: none;
+        }
+        /*.sin-sombra {
+                box-shadow: none;
+            }*/
+        .btn-ver-todo-prod a i{
+            font-size: 29px;
+            margin-top: -2px;
         }
 
         .btn-ver-todo-prod a p{

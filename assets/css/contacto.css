@@ -19,8 +19,9 @@
     height: 250px;
 }
 .container-contacto-title{
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
+
 .container-inputs-flex{
     display: flex;
     gap: 20px;
@@ -80,6 +81,9 @@
     line-height:1.1;
 
 }
+.container-inputs-check p a{
+    color: var(--color-carbon);
+}
 
 .container-contacto-title h2{
     font-family: var(--font-BebasNeue);
@@ -99,7 +103,7 @@
 
 .container-ubicacion .container-icon-ubicacion{
     display: flex;
-    
+    margin-top: -10px;
     gap: 8px;
 }
 .container-ubicacion .container-icon-ubicacion i{
@@ -118,7 +122,9 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
-    margin: 30px 0px;
+    /*margin: 30px 0px;*/
+    padding-bottom: 50px;
+    border-bottom:  2px solid var(--border-contacto);
 }
 
 .btn-google-maps a{
@@ -149,9 +155,17 @@
 
 }
 .container-flex-datContacto{
+    margin-top: 50px;
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+.container-flex-datContacto .title-datos{
+    margin-bottom: 0px;
+}
+
+.container-flex-datContacto .mg-contacto-botton{
+    margin-bottom: 12px;
 }
 .container-flex-icon-datos{
     display: flex;
